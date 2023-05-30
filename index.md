@@ -1,0 +1,17 @@
+I will soon join the University of Zurich as postdoctoral researcher
+with [Prof. Dr. Nicola Serra](https://www.physik.uzh.ch/en/researcharea/lhcb/team/senior-researchers/Serra.html). Being from computer science background,
+I conduct research at the  intersection of particle physics and
+machine learning.
+
+
+I did my Ph.D. at CERN as a doctoral student and was advised by 
+[Dr. Maurizio Pierini](https://scholar.google.com/citations?user=3vZMAs4AAAAJ&hl=en) 
+and [Dr. Jan Kieseler](https://scholar.google.com/citations?user=EV6SU84AAAAJ&hl=en&oi=ao). In my Ph.D, I worked on graph
+neural networks (GNNs) for multi-particle reconstruction. Utilizing
+point-cloud based dynamic GNNs, I proposed the first-ever machine
+learning based end-to-end reconstruction method. While I focused on
+the High Granularity Calorimeter (HGCAL) at the Compact Muon Solenoid
+(CMS) experiment, the techniques studied were general and now are also
+being used for other reconstruction tasks such as track reconstruction.
+
+Please consult my Google scholar profile to see my latest work.
