@@ -1,5 +1,5 @@
 I am a postdoctoral researcher at the University of Zurich
-with [Prof. Dr. Nicola Serra](https://www.physik.uzh.ch/en/researcharea/lhcb/team/senior-researchers/Serra.html). Being from computer science background,
+with [Prof. Dr. Nicola Serra](https://www.physik.uzh.ch/en/groups/serra/team/senior-researchers/Serra.html). Being from computer science background,
 I conduct research at the  intersection of particle physics and
 machine learning.
 
