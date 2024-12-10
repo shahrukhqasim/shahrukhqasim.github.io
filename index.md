@@ -14,4 +14,9 @@ the High Granularity Calorimeter (HGCAL) at the Compact Muon Solenoid
 (CMS) experiment, the techniques studied were general and now are also
 being used for other reconstruction tasks such as track reconstruction.
 
+In my latest work, I presented a case for the use of reinforcement learning for physics instrument design. Find the preprint here (sorry, arxiv delays):
+
+<a href="https://shahrukhqasim.com/documents/Physics_Instrument_Design_with_RL.pdf" target="_blank">PDF: Physics Instrument Design with Reinforcement Learning</a>
+
+
 Please consult my Google scholar profile to see my latest work.
