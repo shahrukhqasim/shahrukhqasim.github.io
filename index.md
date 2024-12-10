@@ -18,5 +18,4 @@ In my latest work, I presented a case for the use of reinforcement learning for 
 
 <a href="https://shahrukhqasim.com/documents/Physics_Instrument_Design_with_RL.pdf" target="_blank">PDF: Physics Instrument Design with Reinforcement Learning</a>
 
-
-Please consult my Google scholar profile to see my latest work.
+Please consult my Google scholar profile for the rest of my work.
